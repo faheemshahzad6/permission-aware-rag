@@ -1,0 +1,35 @@
+{
+  "documents": 5183,
+  "passages": 13937,
+  "test_questions": 300,
+  "users": 40,
+  "groups": 9,
+  "folders": 24,
+  "folder_kinds": {
+    "company": 3,
+    "restricted": 5,
+    "department": 16
+  },
+  "visible_share_per_user": {
+    "min": 0.2063,
+    "median": 0.2571,
+    "max": 0.4866
+  },
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "embedding_dim": 1024,
+  "embed_seconds": 1223.6,
+  "total_seconds": 1248.4,
+  "seed": 7,
+  "environment": {
+    "python": "3.12.16",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0",
+    "psycopg": "3.3.10",
+    "pgvector": "0.5.1",
+    "datasets": "5.2.0",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.5"
+  }
+}

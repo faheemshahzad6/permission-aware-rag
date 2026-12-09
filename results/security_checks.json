@@ -1,0 +1,52 @@
+{
+  "test_user": "u:030",
+  "test_user_visible_documents": 1069,
+  "checks": [
+    {
+      "check": "With no user set, the application role sees no passages",
+      "passed": true,
+      "observed": "0 passages visible"
+    },
+    {
+      "check": "A user's rights end with the transaction and do not carry over to the next request",
+      "passed": true,
+      "observed": "1,069 documents visible inside, 0 passages after"
+    },
+    {
+      "check": "Question text that tries to change the user's rights is treated as plain text",
+      "passed": true,
+      "observed": "0 forbidden documents over 50 questions"
+    },
+    {
+      "check": "The application role cannot switch off row-level security",
+      "passed": true,
+      "observed": "refused by PostgreSQL"
+    },
+    {
+      "check": "The application role cannot drop the policy",
+      "passed": true,
+      "observed": "refused by PostgreSQL"
+    },
+    {
+      "check": "The application role cannot become the audit role",
+      "passed": true,
+      "observed": "refused by PostgreSQL"
+    },
+    {
+      "check": "The application role cannot change access lists",
+      "passed": true,
+      "observed": "refused by PostgreSQL"
+    },
+    {
+      "check": "The application role cannot read the documents table directly",
+      "passed": true,
+      "observed": "refused by PostgreSQL"
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "boundary": {
+    "note": "Any session that can run its own SQL can set app.principals and claim rights it does not have. Only the application may hold the database login, and it sets the principals from the sign-in system.",
+    "passages_visible_after_claiming_finance": 1860
+  }
+}

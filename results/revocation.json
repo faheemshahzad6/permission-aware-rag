@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "folder": "legal-1",
+      "group_removed": "g:sales",
+      "documents": 203,
+      "passages_updated": 574,
+      "users_losing_access": 7,
+      "visible_before_sync": 574,
+      "visible_after_sync": 0,
+      "sync_ms": 1488.4
+    },
+    {
+      "folder": "engineering-1",
+      "group_removed": "g:engineering",
+      "documents": 227,
+      "passages_updated": 613,
+      "users_losing_access": 8,
+      "visible_before_sync": 613,
+      "visible_after_sync": 0,
+      "sync_ms": 1715.7
+    },
+    {
+      "folder": "people-1",
+      "group_removed": "g:people",
+      "documents": 232,
+      "passages_updated": 625,
+      "users_losing_access": 7,
+      "visible_before_sync": 625,
+      "visible_after_sync": 0,
+      "sync_ms": 1523.6
+    },
+    {
+      "folder": "clinical-0",
+      "group_removed": "g:regulatory",
+      "documents": 223,
+      "passages_updated": 601,
+      "users_losing_access": 6,
+      "visible_before_sync": 601,
+      "visible_after_sync": 0,
+      "sync_ms": 1611.0
+    },
+    {
+      "folder": "clinical-1",
+      "group_removed": "g:clinical",
+      "documents": 238,
+      "passages_updated": 635,
+      "users_losing_access": 10,
+      "visible_before_sync": 635,
+      "visible_after_sync": 0,
+      "sync_ms": 1419.6
+    },
+    {
+      "folder": "engineering-0",
+      "group_removed": "g:engineering",
+      "documents": 202,
+      "passages_updated": 544,
+      "users_losing_access": 8,
+      "visible_before_sync": 544,
+      "visible_after_sync": 0,
+      "sync_ms": 1242.7
+    },
+    {
+      "folder": "engineering-1",
+      "group_removed": "g:research",
+      "documents": 227,
+      "passages_updated": 613,
+      "users_losing_access": 3,
+      "visible_before_sync": 613,
+      "visible_after_sync": 0,
+      "sync_ms": 1732.6
+    },
+    {
+      "folder": "legal-1",
+      "group_removed": "g:legal",
+      "documents": 203,
+      "passages_updated": 574,
+      "users_losing_access": 5,
+      "visible_before_sync": 574,
+      "visible_after_sync": 0,
+      "sync_ms": 1375.9
+    },
+    {
+      "folder": "clinical-0",
+      "group_removed": "g:clinical",
+      "documents": 223,
+      "passages_updated": 601,
+      "users_losing_access": 8,
+      "visible_before_sync": 601,
+      "visible_after_sync": 0,
+      "sync_ms": 1551.9
+    },
+    {
+      "folder": "legal-0",
+      "group_removed": "g:legal",
+      "documents": 207,
+      "passages_updated": 548,
+      "users_losing_access": 5,
+      "visible_before_sync": 548,
+      "visible_after_sync": 0,
+      "sync_ms": 1628.8
+    },
+    {
+      "folder": "research-0",
+      "group_removed": "g:research",
+      "documents": 205,
+      "passages_updated": 515,
+      "users_losing_access": 3,
+      "visible_before_sync": 515,
+      "visible_after_sync": 0,
+      "sync_ms": 1280.2
+    },
+    {
+      "folder": "sales-0",
+      "group_removed": "g:finance",
+      "documents": 216,
+      "passages_updated": 598,
+      "users_losing_access": 7,
+      "visible_before_sync": 598,
+      "visible_after_sync": 0,
+      "sync_ms": 854.4
+    },
+    {
+      "folder": "research-1",
+      "group_removed": "g:sales",
+      "documents": 230,
+      "passages_updated": 602,
+      "users_losing_access": 6,
+      "visible_before_sync": 602,
+      "visible_after_sync": 0,
+      "sync_ms": 620.0
+    },
+    {
+      "folder": "finance-0",
+      "group_removed": "g:finance",
+      "documents": 230,
+      "passages_updated": 619,
+      "users_losing_access": 7,
+      "visible_before_sync": 619,
+      "visible_after_sync": 0,
+      "sync_ms": 818.6
+    },
+    {
+      "folder": "sales-1",
+      "group_removed": "g:sales",
+      "documents": 200,
+      "passages_updated": 548,
+      "users_losing_access": 7,
+      "visible_before_sync": 548,
+      "visible_after_sync": 0,
+      "sync_ms": 542.7
+    },
+    {
+      "folder": "regulatory-0",
+      "group_removed": "g:regulatory",
+      "documents": 194,
+      "passages_updated": 502,
+      "users_losing_access": 8,
+      "visible_before_sync": 502,
+      "visible_after_sync": 0,
+      "sync_ms": 486.0
+    },
+    {
+      "folder": "people-0",
+      "group_removed": "g:people",
+      "documents": 234,
+      "passages_updated": 626,
+      "users_losing_access": 7,
+      "visible_before_sync": 626,
+      "visible_after_sync": 0,
+      "sync_ms": 654.6
+    },
+    {
+      "folder": "regulatory-1",
+      "group_removed": "g:regulatory",
+      "documents": 213,
+      "passages_updated": 565,
+      "users_losing_access": 8,
+      "visible_before_sync": 565,
+      "visible_after_sync": 0,
+      "sync_ms": 579.3
+    },
+    {
+      "folder": "research-1",
+      "group_removed": "g:research",
+      "documents": 230,
+      "passages_updated": 602,
+      "users_losing_access": 2,
+      "visible_before_sync": 602,
+      "visible_after_sync": 0,
+      "sync_ms": 676.5
+    },
+    {
+      "folder": "sales-0",
+      "group_removed": "g:sales",
+      "documents": 216,
+      "passages_updated": 598,
+      "users_losing_access": 7,
+      "visible_before_sync": 598,
+      "visible_after_sync": 0,
+      "sync_ms": 1249.8
+    }
+  ],
+  "summary": {
+    "events": 20,
+    "passages_visible_before_sync_total": 11703,
+    "passages_visible_after_sync_total": 0,
+    "median_passages_updated": 599.5,
+    "median_sync_ms": 1265.0,
+    "max_sync_ms": 1732.6
+  },
+  "group_membership_removed": {
+    "passages_visible_with_group": 1668,
+    "passages_visible_on_next_request": 0
+  }
+}

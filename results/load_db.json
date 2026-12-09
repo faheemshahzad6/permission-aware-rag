@@ -1,0 +1,8 @@
+{
+  "passages_loaded": 13937,
+  "load_seconds": 5.3,
+  "hnsw_build_seconds": 3.8,
+  "table_size": "213 MB",
+  "postgres": "PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1)",
+  "pgvector": "1.0.0"
+}
