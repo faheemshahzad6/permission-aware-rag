@@ -1,17 +1,18 @@
 [project]
 name = "permission-aware-rag"
-version = "0.0.0"
-description = "Permission-aware knowledge assistant: placeholder, nothing run yet."
+version = "0.1.0"
+description = "A knowledge assistant whose search enforces each user's document rights inside PostgreSQL, measured for leaks and lost answers."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
-# Planned dependencies. Not yet locked: versions will be pinned when the first stage runs.
 dependencies = [
-    "psycopg[binary]",
-    "pgvector",
-    "sentence-transformers",
-    "numpy",
-    "pytest",
+    "datasets==5.2.0",
+    "mlx-lm==0.32.2",
+    "numpy==2.5.5",
+    "pgvector==0.5.1",
+    "psycopg[binary]==3.3.10",
+    "sentence-transformers==6.3.0",
+    "torch==2.15.0",
 ]
 
 [build-system]
@@ -20,3 +21,12 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/permission_aware_rag"]
+
+[tool.ruff]
+line-length = 120
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]

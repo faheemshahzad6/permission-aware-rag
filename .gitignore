@@ -1,21 +1,9 @@
-# Python and tooling
-__pycache__/
-*.py[cod]
 .venv/
+__pycache__/
+*.pyc
 .pytest_cache/
 .ruff_cache/
-*.egg-info/
-.DS_Store
-
-# Models, datasets and caches never go in git
-*.safetensors
-*.bin
-*.gguf
-*.pt
-*.onnx
-*.parquet
+work/
 *.npy
-.cache/
-data/
-models/
-results/runs/
+*.safetensors
+results/smoke-*
