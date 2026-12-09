@@ -1,5 +1,7 @@
 # Permission-aware knowledge assistant
 
+Built and measured by [Coreferent](https://www.coreferent.com): whether search with access rights inside the query ever returns a document a person may not open. Write-up: [coreferent.com/work/permission-aware-rag](https://www.coreferent.com/work/permission-aware-rag). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository is a knowledge assistant over documents in which every person's access rights are enforced inside the search query, by PostgreSQL row-level security, so the search can only return passages that person may open. Measured on 12,000 (user, question) pairs from the public SciFact collection with an invented company of 40 users and 24 folders, it returned 0 forbidden documents, and no forbidden passage ever reached the ranking step. A search over everything put at least one forbidden document in the top 10 for all 12,000 pairs. Filtering those results afterwards also reached 0 leaks, but filtering the top 10 left a median of 4 documents of the 10 asked for, and filtering a deeper top 100 ranked slightly better than our design (nDCG@10 0.755 against 0.735) while reading forbidden text for every pair. Telling the answer model in its instructions not to use restricted passages did not hold: it cited a restricted passage in 11 of 25 answers where only restricted documents were relevant.
 
 ## Results
